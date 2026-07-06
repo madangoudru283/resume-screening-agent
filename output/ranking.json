@@ -1,0 +1,44 @@
+[
+    {
+        "Rank":1,
+        "Filename":"Madan_AI_Research_Optimized.pdf",
+        "Candidate Name":"MADAN KUMAR GOUDRU G S",
+        "Email":"madangouda283@gmail.com",
+        "Phone":"+91-9353457670",
+        "Education":"B.E. in Computer Science & Engineering \u2014 AMC Engineering College",
+        "Experience Summary":"PROFESSIONAL INTERNSHIPS | App Development Intern Using Generative AI \u2014 Mindmatrix",
+        "Match Score (%)":36.62,
+        "TF-IDF Similarity (%)":10.78,
+        "Skills Score (%)":53.85,
+        "Matched Skills":"excel, git, github, numpy, pandas, python, sql",
+        "Unmatched Skills":"etl, mysql, postgresql, power bi, statistics, tableau",
+        "Top 3 Reasons":"Demonstrates alignment in key technical skills: Sql, Pandas, Python, Git.; Academic credentials fit the profile: B.E. in Computer Science & Engineering \u2014 AMC Engineering College.; Possesses hands-on project or work exposure: PROFESSIONAL INTERNSHIPS.",
+        "Reasons List":[
+            "Demonstrates alignment in key technical skills: Sql, Pandas, Python, Git.",
+            "Academic credentials fit the profile: B.E. in Computer Science & Engineering \u2014 AMC Engineering College.",
+            "Possesses hands-on project or work exposure: PROFESSIONAL INTERNSHIPS."
+        ],
+        "Extracted Skills":"agentic, aws, cnn, computer vision, css, embeddings, excel, generative ai, git, github, html, javascript, large language models, natural language processing, nlp, numpy, oci, opencv, oracle, pandas, python, pytorch, scikit-learn, similarity metrics, sql, tensorflow, tokenization, typescript, vectorization, yolov8"
+    },
+    {
+        "Rank":2,
+        "Filename":"Madan sft.pdf",
+        "Candidate Name":"MADAN KUMAR GOUDRU G S",
+        "Email":"madangouda283@gmail.com",
+        "Phone":"+91-9353457670",
+        "Education":"\u2022AMC Engineering college Dec 2022 - May 2026",
+        "Experience Summary":"Computer Science and Engineering graduate with a strong foundation in software development, programming, and | problem-solving. Proficient in Python, Java, SQL, HTML, CSS, and JavaScript, with hands-on experience through",
+        "Match Score (%)":25.93,
+        "TF-IDF Similarity (%)":7.13,
+        "Skills Score (%)":38.46,
+        "Matched Skills":"excel, git, github, python, sql",
+        "Unmatched Skills":"etl, mysql, numpy, pandas, postgresql, power bi, statistics, tableau",
+        "Top 3 Reasons":"Demonstrates alignment in key technical skills: Sql, Git, Python, Excel.; Academic credentials fit the profile: AMC Engineering college Dec 2022 - May 2026.; Possesses hands-on project or work exposure: Computer Science and Engineering graduate with a strong foundation in software development, programming, and.",
+        "Reasons List":[
+            "Demonstrates alignment in key technical skills: Sql, Git, Python, Excel.",
+            "Academic credentials fit the profile: AMC Engineering college Dec 2022 - May 2026.",
+            "Possesses hands-on project or work exposure: Computer Science and Engineering graduate with a strong foundation in software development, programming, and."
+        ],
+        "Extracted Skills":"aws, cnn, computer vision, css, excel, gen ai, generative ai, git, github, html, java, javascript, nlp, oci, oracle, python, software development, sql, typescript, yolov8"
+    }
+]

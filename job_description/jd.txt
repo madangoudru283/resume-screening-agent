@@ -1,0 +1,26 @@
+Job Title: Data Analyst
+Location: Remote / Bengaluru, India
+Type: Full-Time
+
+About the Role:
+We are looking for a Data Analyst to join our analytics team. You will be responsible for translating complex datasets into actionable business intelligence by cleaning and preprocessing data, performing statistical modeling, and designing interactive dashboards.
+
+Key Responsibilities:
+- Retrieve, clean, and preprocess structured and unstructured data using Python (pandas, numpy) and SQL.
+- Wrote optimized, complex SQL queries to pull data from PostgreSQL, MySQL, and cloud databases.
+- Develop, evaluate, and maintain interactive business intelligence dashboards using Tableau or Power BI.
+- Perform statistical analysis, including regression modeling, hypothesis testing, and A/B testing, to drive decision making.
+- Work closely with business teams to gather requirements, build ETL pipelines, and write detailed technical documentation.
+
+Requirements:
+- Strong programming skills in Python (specifically pandas and numpy for data manipulation).
+- Proficient in SQL (writing complex joins, windows functions, and subqueries).
+- Experience creating dashboards in Tableau, Power BI, or similar data visualization tools.
+- Strong understanding of statistics: probability distributions, regression, and A/B testing methodologies.
+- Familiarity with version control using Git and GitHub.
+- Excellent communication and analytical skills.
+
+Preferred Qualifications:
+- Prior experience working in data analytics, business intelligence, or finance.
+- Familiarity with Excel spreadsheets (VLOOKUPs, pivot tables, macros).
+- Familiarity with python-dotenv and loading environment variables.
